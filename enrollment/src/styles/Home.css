@@ -1,0 +1,118 @@
+/* ================= HERO SECTION ================= */
+
+.main {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Carousel Full Height */
+.carousel,
+.carousel-inner,
+.carousel-item {
+    height: 100vh;
+}
+
+.carousel-item img {
+    height: 100vh;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 6s ease;
+}
+
+/* Smooth Zoom Effect */
+.carousel-item.active img {
+    transform: scale(1.05);
+}
+
+/* Gradient Overlay */
+.main::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.75) 20%,
+        rgba(0, 0, 0, 0.45) 50%,
+        rgba(0, 0, 0, 0.2) 100%
+    );
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* ================= HERO TEXT ================= */
+
+.overlay-content {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    color: white;
+    z-index: 2;
+    max-width: 650px;
+    animation: fadeUp 1.2s ease;
+}
+
+.overlay-content h1 {
+    font-size: 60px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-shadow: 2px 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.overlay-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* ================= COURSES SECTION ================= */
+
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-50%);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+    .overlay-content h1 {
+        font-size: 30px;
+    }
+
+    .overlay-content p {
+        font-size: 12px;
+    }
+
+    .overlay-content {
+        left: 5%;
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 576px) {
+    .overlay-content {
+        text-align: center;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .overlay-content h1 {
+        font-size: 20px;
+    }
+
+    .overlay-content p {
+        font-size: 12px;
+    }
+}

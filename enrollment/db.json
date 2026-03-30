@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "997f",
+      "name": "Bhoomika",
+      "email": "bhoomika@123",
+      "department": "ec",
+      "course": "PFS"
+    },
+    {
+      "id": "46b5",
+      "name": "ERTY",
+      "email": "EFGHJ@123",
+      "department": "CVBNMVBNM",
+      "course": "VBNM"
+    }
+  ]
+}
